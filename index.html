@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Web Title -->
+        <title>Dev Board</title>
+
+        <!-- Favicon -->
+        <link rel="shortcut icon" href="assets/img/logo.png" type="image/x-icon">
+
+        <!-- Bootstrap CSS File -->
+        <link rel="stylesheet" type="text/css" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+
+        <!-- Theme CSS -->
+        <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+    </head>
+    
+    <body>
+        <!-- Header Section Start -->
+        <header class="header-section">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col nav-col no-padding">
+                        <nav class="navbar">
+                            <div class="container-fluid">
+                                <!-- Logo -->
+                                <a class="navbar-brand">
+                                    <img src="assets/img/logo.png" alt="Logo" class="d-inline-block align-text-top">
+                                    <span class="logo-text font-light">Dev<span class="font-bold">Board</span></span>
+                                </a>
+
+                                <div class="d-flex">
+                                    <div class="task-num-div">
+                                        <img src="assets/img/checkbox.png" alt="">
+                                        <span id="completed-task" class="font-bold">23</span>
+                                    </div>
+                                    <button id="themeBtn" class="btn-theme">
+                                        <img src="assets/img/theme-btn.png" alt="Theme changing button">
+                                    </button>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>                
+                </div>
+            </div>
+        </header>
+        <!-- Header Section End -->
+
+
+        <!-- Task & History Section Start -->
+        <section class="task-history-section">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-9 task-section">
+                        <div class="row section-head">
+                            <div class="col-3 task-assigned align-items-center">
+                                <div class="check">
+                                    <img src="assets/img/checkbox.png" alt="Ckeckbox">
+                                </div>
+                                
+                                <div class="task-assigned-box">
+                                    <p class="font-medium">Task Assigned</p>
+                                    <span class="font-bold">0<span id="assigned-tasks">6</span></span>
+                                </div>
+                            </div>
+
+                            <div class="col-5 banner">
+                                <img src="assets/img/board.png" alt="Calender">
+                                <p class="banner-text font-medium">Discover Something New Today!</p>
+                            </div>
+
+                            <div class="col-3 calender-box align-items-center">
+                                <div class="calender">
+                                    <img src="assets/img/calender.png" alt="">
+                                </div>
+                                <div class="today">
+                                    <p id="currentDay">Sun</p>
+                                    <span id="currentDate" class="font-bold">Oct 19 2025</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-12 task-parent">
+                                <div class="all-tasks">
+                                    <!-- First Task -->
+                                    <div class="task-box">
+                                        <div class="task-head">
+                                            <div class="task-badge">
+                                                <span>ShopEase</span>
+                                            </div>
+
+                                            <h5 id="first-task-heading">Fix Mobile Button Issue </h5>
+                                            
+                                            <div class="task-details">
+                                                <p class="">Debug using Chrome DevTools, check for overlapping elements, and ensure onClick works properly and ensure onClick works properly</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="task-footer">
+                                            <div class="deadline-date">
+                                                <span>Deadline</span>
+                                                <p class="font-medium">21 November 2025</p>
+                                            </div>
+
+                                            <button id="first-complete-btn" href="#" class="global-btn complete-btn" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Completed</button>
+                                            
+                                            <!-- Modal -->
+                                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel">
+                                                <div class="modal-dialog">
+                                                    <div class="modal-content">
+                                                        <div class="modal-header">
+                                                            <h1 class="modal-title fs-5" id="exampleModalLabel">Hurrah!!!</h1>
+                                                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                                        </div>
+                                                        <div class="modal-body">
+                                                            You have successfully completed your task
+                                                        </div>
+                                                        <div class="modal-footer">
+                                                            <button type="button" class="btn global-btn" data-bs-dismiss="modal">Close</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Second Task -->
+                                    <div class="task-box">
+                                        <div class="task-head">
+                                            <div class="task-badge">
+                                                <span>CloudSync</span>
+                                            </div>
+
+                                            <h5 id="second-task-heading">Add Dark Mode</h5>
+                                            
+                                            <div class="task-details">
+                                                <p class="">Store the user's preference in localStorage, update CSS variables dynamically, and apply a smooth transition effect.</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="task-footer">
+                                            <div class="deadline-date">
+                                                <span>Deadline</span>
+                                                <p class="font-medium">21 November 2025</p>
+                                            </div>
+
+                                            <button id="second-complete-btn" href="#" class="global-btn complete-btn"type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Completed</button>
+                                            
+                                            <!-- Modal -->
+                                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel">
+                                                <div class="modal-dialog">
+                                                    <div class="modal-content">
+                                                        <div class="modal-header">
+                                                            <h1 class="modal-title fs-5" id="exampleModalLabel">Hurrah!!!</h1>
+                                                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                                        </div>
+                                                        <div class="modal-body">
+                                                            You have successfully completed your task
+                                                        </div>
+                                                        <div class="modal-footer">
+                                                            <button type="button" class="btn global-btn" data-bs-dismiss="modal">Close</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Third Task -->
+                                    <div class="task-box">
+                                        <div class="task-head">
+                                            <div class="task-badge">
+                                                <span>SwiftPay</span>
+                                            </div>
+
+                                            <h5 id="third-task-heading">Optimize  Home page</h5>
+                                            
+                                            <div class="task-details">
+                                                <p class="">Debug using Chrome DevTools, check for overlapping elements, and ensure onClick works properly and ensure onClick works properly</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="task-footer">
+                                            <div class="deadline-date">
+                                                <span>Deadline</span>
+                                                <p class="font-medium">21 November 2025</p>
+                                            </div>
+
+                                            <button id="third-complete-btn" href="#" class="global-btn complete-btn"type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Completed</button>
+                                            
+                                            <!-- Modal -->
+                                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel">
+                                                <div class="modal-dialog">
+                                                    <div class="modal-content">
+                                                        <div class="modal-header">
+                                                            <h1 class="modal-title fs-5" id="exampleModalLabel">Hurrah!!!</h1>
+                                                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                                        </div>
+                                                        <div class="modal-body">
+                                                            You have successfully completed your task
+                                                        </div>
+                                                        <div class="modal-footer">
+                                                            <button type="button" class="btn global-btn" data-bs-dismiss="modal">Close</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Fourth Task -->
+                                    <div class="task-box">
+                                        <div class="task-head">
+                                            <div class="task-badge">
+                                                <span>Meta</span>
+                                            </div>
+
+                                            <h5 id="fourth-task-heading">Add new emoji 🤲</h5>
+                                            
+                                            <div class="task-details">
+                                                <p class="">Debug using Chrome DevTools, check for overlapping elements, and ensure onClick works properly and ensure onClick works properly</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="task-footer">
+                                            <div class="deadline-date">
+                                                <span>Deadline</span>
+                                                <p class="font-medium">21 November 2025</p>
+                                            </div>
+
+                                            <button id="fourth-complete-btn" href="#" class="global-btn complete-btn"type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Completed</button>
+                                            
+                                            <!-- Modal -->
+                                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel">
+                                                <div class="modal-dialog">
+                                                    <div class="modal-content">
+                                                        <div class="modal-header">
+                                                            <h1 class="modal-title fs-5" id="exampleModalLabel">Hurrah!!!</h1>
+                                                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                                        </div>
+                                                        <div class="modal-body">
+                                                            You have successfully completed your task
+                                                        </div>
+                                                        <div class="modal-footer">
+                                                            <button type="button" class="btn global-btn" data-bs-dismiss="modal">Close</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Fifth Task -->
+                                    <div class="task-box">
+                                        <div class="task-head">
+                                            <div class="task-badge">
+                                                <span>Google LLC</span>
+                                            </div>
+
+                                            <h5 id="fifth-task-heading">Integrate OpenAI API</h5>
+                                            
+                                            <div class="task-details">
+                                                <p class="">Debug using Chrome DevTools, check for overlapping elements, and ensure onClick works properly and ensure onClick works properly</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="task-footer">
+                                            <div class="deadline-date">
+                                                <span>Deadline</span>
+                                                <p class="font-medium">21 November 2025</p>
+                                            </div>
+
+                                            <button id="fifth-complete-btn" href="#" class="global-btn complete-btn"type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Completed</button>
+                                            
+                                            <!-- Modal -->
+                                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel">
+                                                <div class="modal-dialog">
+                                                    <div class="modal-content">
+                                                        <div class="modal-header">
+                                                            <h1 class="modal-title fs-5" id="exampleModalLabel">Hurrah!!!</h1>
+                                                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                                        </div>
+                                                        <div class="modal-body">
+                                                            You have successfully completed your task
+                                                        </div>
+                                                        <div class="modal-footer">
+                                                            <button type="button" class="btn global-btn" data-bs-dismiss="modal">Close</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Sixth Task -->
+                                    <div class="task-box">
+                                        <div class="task-head">
+                                            <div class="task-badge">
+                                                <span>Glassdoar</span>
+                                            </div>
+
+                                            <h5 id="sixth-task-heading">Improve Job searching</h5>
+                                            
+                                            <div class="task-details">
+                                                <p class="">Debug using Chrome DevTools, check for overlapping elements, and ensure onClick works properly and ensure onClick works properly</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="task-footer">
+                                            <div class="deadline-date">
+                                                <span>Deadline</span>
+                                                <p class="font-medium">21 November 2025</p>
+                                            </div>
+
+                                            <button id="sixth-complete-btn" href="#" class="global-btn complete-btn"type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Completed</button>
+                                            
+                                            <!-- Modal -->
+                                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel">
+                                                <div class="modal-dialog">
+                                                    <div class="modal-content">
+                                                        <div class="modal-header">
+                                                            <h1 class="modal-title fs-5" id="exampleModalLabel">Hurrah!!!</h1>
+                                                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                                        </div>
+                                                        <div class="modal-body">
+                                                            You have successfully completed your task
+                                                        </div>
+                                                        <div class="modal-footer">
+                                                            <button type="button" class="btn global-btn" data-bs-dismiss="modal">Close</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 no-padding">
+                        <div class="activity-log">
+                            <div class="activity-head">
+                                <p>
+                                    <img src="assets/img/activity.png" alt="Acrivity Image">
+                                    <span class="font-medium">Activity Log</span>
+                                </p>
+
+                                <button id="clearHistoryBtn" class="global-btn">Clear History</button>
+                            </div>
+
+                            <!-- Histories -->
+                            <div id="histories" class="histories">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Task & History Section End -->
+
+
+        <!-- Bootstrap JS File -->
+        <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Theme JS -->
+        <script src="assets/js/utilities.js"></script>
+        <script src="assets/js/main.js"></script>
+    </body>
+</html>
